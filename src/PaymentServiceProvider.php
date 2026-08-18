@@ -24,12 +24,12 @@ class PaymentServiceProvider extends ServiceProvider
 
     public function boot(): void
     {
+        $this->loadMigrationsFrom(__DIR__ . '/../database/migrations');
+
         if ($this->app->runningInConsole()) {
             $this->publishes([
                 __DIR__ . '/../config/moe-payment.php' => config_path('moe-payment.php'),
             ], 'moe-payment-config');
-
-            $this->loadMigrationsFrom(__DIR__ . '/../database/migrations');
         }
     }
 }

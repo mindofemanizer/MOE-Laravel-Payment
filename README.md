@@ -1,6 +1,6 @@
-﻿# MOE Laravel Payment
+# MOE Laravel Payment
 
-Package pembayaran multigateway untuk Laravel â€” Midtrans, Xendit, Stripe.
+Package pembayaran multigateway untuk Laravel — Midtrans, Xendit, Stripe.
 
 ## Persyaratan
 
@@ -131,4 +131,4 @@ composer test
 
 ## Lisensi
 
-MIT Â© MOE (MindOfEmanizer)
+MIT © MOE (MindOfEmanizer)

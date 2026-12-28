@@ -4,13 +4,13 @@ Package pembayaran multigateway untuk Laravel — Midtrans, Xendit, Stripe.
 
 ## Persyaratan
 
-- PHP `^8.2`
+- PHP `^8.3`
 - Laravel `^11 | ^12 | ^13`
 
 ## Instalasi
 
 ```bash
-composer require moe/laravel-payment:dev-main
+composer require moe/laravel-payment:^1.0
 php artisan vendor:publish --provider="Moe\\Payment\\PaymentServiceProvider" --tag="moe-payment-config"
 php artisan migrate
 ```
